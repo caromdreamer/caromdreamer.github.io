@@ -22,3 +22,4 @@ RUN git config --global --add safe.directory /srv/jekyll
 ENTRYPOINT [ "entrypoint.sh" ]
 
 CMD [ "bundle", "exec", "jekyll", "serve", "--force_polling", "-H", "0.0.0.0", "-P", "4000" ]
+
