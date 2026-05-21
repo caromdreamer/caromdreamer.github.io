@@ -95,14 +95,14 @@ author:
       url: "mailto:hsnks100@gmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/hsnks100"
+      url: "https://github.com/caromdreamer"
 
 # https://mmistakes.github.io/minimal-mistakes/docs/configuration/#site-footer
 footer:
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/hsnks100"
+      url: "https://github.com/caromdreamer"
 
 # Reading Files
 include:
@@ -215,7 +215,7 @@ comments:
   utterances:
     theme                : "github-light" # "github-light" (default), "github-dark"
     issue_term           : "pathname" # "pathname" (default)
-    repo                 : "hsnks100/hsnks100.github.io"
+    repo                 : "caromdreamer/caromdreamer.github.io"
 staticman:
   allowedFields          : # ['name', 'email', 'url', 'message']
   branch                 : # "master"
